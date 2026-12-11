@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#211810">
+<title>A Little Something for Ma'am KC</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background-glow"></div>
+<div class="grain"></div>
+<div id="particles"></div>
+
+<button class="music-button" id="musicButton" aria-label="Toggle music">
+    ♫ <span id="musicLabel">Music</span>
+</button>
+
+<main>
+
+<!-- INTRODUCTION -->
+
+<section class="intro screen active" id="intro">
+
+    <div class="intro-stars">✦　✧　✦</div>
+
+    <p class="eyebrow">A SMALL GESTURE OF APPRECIATION</p>
+
+    <h1 class="main-title">
+        For Ma'am<br>
+        <span>KC</span>
+    </h1>
+
+    <p class="intro-description">
+        Some people make a difference<br>
+        without even realizing it.
+    </p>
+
+    <div class="envelope-area" id="envelopeArea">
+
+        <div class="envelope" id="envelope">
+
+            <div class="env-back"></div>
+            <div class="env-letter"></div>
+            <div class="env-front"></div>
+            <div class="env-flap"></div>
+
+            <div class="seal" id="seal">
+                <span>♥</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <button class="gold-button" id="openButton">
+        Open your letter <span>♡</span>
+    </button>
+
+    <p class="tiny-note">A little something, made just for you.</p>
+
+</section>
+
+
+<!-- MAIN LETTER -->
+
+<section class="letter-screen screen" id="letterScreen">
+
+    <div class="section-heading">
+        <p class="eyebrow">A LETTER FROM THE HEART</p>
+        <h2>Words of <em>gratitude</em></h2>
+        <div class="ornament">❧ ✦ ❧</div>
+    </div>
+
+    <div class="paper">
+
+        <div class="paper-corner top-left">❀</div>
+        <div class="paper-corner top-right">❀</div>
+        <div class="paper-corner bottom-left">❀</div>
+        <div class="paper-corner bottom-right">❀</div>
+
+        <p class="paper-label">A LITTLE NOTE OF APPRECIATION</p>
+
+        <h2 class="dear">Dear Ma'am KC,</h2>
+
+        <div class="letter-text" id="letterText"></div>
+
+        <div class="signature">
+            <p>With heartfelt appreciation,</p>
+            <span>JoEm Junio.</span>
+            <div class="signature-heart">♡</div>
+        </div>
+
+        <div class="paper-bottom">
+            THANK YOU FOR EVERYTHING
+        </div>
+
+    </div>
+
+    <button class="outline-button" id="replayButton">
+        ↻ Read the letter again
+    </button>
+
+    <button class="next-button" id="toBook">
+        There's a little more... ↓
+    </button>
+
+</section>
+
+
+<!-- APPRECIATION BOOK -->
+
+<section class="book-screen screen" id="bookScreen">
+
+    <p class="eyebrow">A FEW THINGS WORTH REMEMBERING</p>
+
+    <h2 class="section-title">A little book of <em>appreciation</em></h2>
+
+    <p class="section-description">
+        Three little reminders of why your kindness matters.
+    </p>
+
+    <div class="book">
+
+        <div class="book-top">
+            <span>✦</span>
+            <p>THINGS I APPRECIATE</p>
+            <span>✦</span>
+        </div>
+
+        <div class="book-content" id="bookContent">
+
+            <div class="book-icon">❀</div>
+
+            <p class="book-number" id="bookNumber">01 — 03</p>
+
+            <h3 id="bookTitle">Your patience</h3>
+
+            <p class="book-message" id="bookMessage">
+                Thank you for staying calm and patient with us, even when things don't always go as planned.
+            </p>
+
+        </div>
+
+        <div class="book-controls">
+            <button id="prevPage" aria-label="Previous page">←</button>
+            <span id="pageIndicator">1 / 3</span>
+            <button id="nextPage" aria-label="Next page">→</button>
+        </div>
+
+    </div>
+
+    <button class="next-button" id="toSecrets">
+        One last little surprise... ↓
+    </button>
+
+</section>
+
+
+<!-- SECRET NOTES -->
+
+<section class="secret-screen screen" id="secretScreen">
+
+    <p class="eyebrow">SOMETHING EXTRA</p>
+
+    <h2 class="section-title">Little hidden <em>notes</em></h2>
+
+    <p class="section-description">
+        There are three little messages waiting for you.
+        Tap each envelope to open them.
+    </p>
+
+    <div class="secret-grid">
+
+        <button class="secret-card" data-secret="0">
+            <span class="mini-envelope">✉</span>
+            <span>Note No. 01</span>
+            <small>Tap to reveal</small>
+        </button>
+
+        <button class="secret-card" data-secret="1">
+            <span class="mini-envelope">✉</span>
+            <span>Note No. 02</span>
+            <small>Tap to reveal</small>
+        </button>
+
+        <button class="secret-card" data-secret="2">
+            <span class="mini-envelope">✉</span>
+            <span>Note No. 03</span>
+            <small>Tap to reveal</small>
+        </button>
+
+    </div>
+
+    <div class="secret-message" id="secretMessage">
+        <div class="secret-heart">♡</div>
+        <p id="secretText"></p>
+        <button id="closeSecret">Close note</button>
+    </div>
+
+    <p class="secret-progress" id="secretProgress">
+        0 of 3 notes discovered
+    </p>
+
+    <button class="next-button" id="toFinal" disabled>
+        Continue to the final page ↓
+    </button>
+
+</section>
+
+
+<!-- FINAL PAGE -->
+
+<section class="final-screen screen" id="finalScreen">
+
+    <div class="final-stars">✧ ✦ ✧</div>
+
+    <p class="eyebrow">BEFORE YOU GO</p>
+
+    <h1 class="final-title">
+        One last thing,<br>
+        <em>Ma'am KC.</em>
+    </h1>
+
+    <div class="final-divider">❧ ✦ ❧</div>
+
+    <div class="final-card">
+
+        <p class="final-quote">
+            "You may not always realize it, but your patience and kindness make a difference in ways you might never see."
+        </p>
+
+        <p class="final-message">
+            I hope you never forget that the things you do matter.
+            Thank you for being more than just a teacher who gives lessons,
+            but someone who genuinely wants her students to grow and learn.
+        </p>
+
+        <div class="final-heart">♡</div>
+
+        <h2>Thank you, Ma'am KC.</h2>
+
+        <p class="final-signature">With appreciation, always.</p>
+
+    </div>
+
+    <button class="gold-button" id="restartButton">
+        Experience it again ↻
+    </button>
+
+    <p class="footer-note">A little letter that carries a lot of gratitude.</p>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
